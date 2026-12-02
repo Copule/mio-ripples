@@ -4,6 +4,20 @@
 
 A standalone, UI-free water background with pointer and touch ripples, edge reflections, and drifting hydrangeas that respond to the waves. No framework, backend, account, or external assets are required.
 
+## 浏览器实测截图 · Live screenshots
+
+桌面鼠标划过水面，波纹沿轨迹扩散。  
+Move the pointer across the desktop preview to create a trail of ripples.
+
+![桌面划动水波，四朵绣球围绕水面](docs/images/desktop-swipe.png)
+
+| 桌面轻点 · Desktop click | 手机轻触 · Simulated mobile tap |
+| :---: | :---: |
+| <img src="docs/images/desktop-click.png" alt="鼠标轻点后扩散的环形波纹" width="470"> | <img src="docs/images/mobile-tap.png" alt="390 px 窄屏模拟轻触后出现的涟漪" width="180"> |
+
+截图来自真实浏览器运行，手机画面为 390 px 触屏模拟。  
+Captured from the running preview; the mobile example uses touch emulation at 390 px.
+
 ## 快速接入 · Quick start
 
 把 `water-background.js` 放在网页同目录，加入下面一行。放在子目录也可以，把 `src` 改成相应的文件路径即可。
